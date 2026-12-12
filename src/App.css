@@ -1,0 +1,188 @@
+.about-container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 20px;
+  color: #424242;
+  font-family: Arial, sans-serif;
+}
+
+.about-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.about-heading h1 {
+  font-size: 25px;
+  font-weight: 400;
+  margin: 12px;
+}
+
+.about-container hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 35px 0;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.about-content p {
+  margin-bottom: 25px;
+}
+
+.about-content a {
+  color: #387ed1;
+  text-decoration: none;
+  margin: 0 4px;
+}
+
+
+
+.signup-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 1100px;
+  margin: 70px auto;
+  padding: 20px;
+  gap: 50px;
+}
+
+.signup-left {
+  width: 55%;
+}
+
+.signup-left h1 {
+  font-size: 35px;
+  font-weight: 400;
+  color: #424242;
+}
+
+.signup-left p {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.signup-left img {
+  width: 100%;
+  max-width: 450px;
+}
+
+.signup-right {
+  width: 350px;
+  padding: 30px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.signup-right h2 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.signup-right p {
+  color: gray;
+}
+
+.signup-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.signup-right input {
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.signup-right button {
+  padding: 13px;
+  background: #387ed1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup-right small {
+  display: block;
+  margin-top: 20px;
+  color: gray;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .signup-container {
+    flex-direction: column;
+  }
+
+  .signup-left,
+  .signup-right {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+
+.pricing-container {
+  max-width: 1100px;
+  margin: 70px auto;
+  padding: 20px;
+  text-align: center;
+  color: #424242;
+}
+
+.pricing-container h1 {
+  font-size: 35px;
+  font-weight: 400;
+}
+
+.pricing-subtitle {
+  color: gray;
+  margin-bottom: 60px;
+}
+
+.pricing-cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 40px;
+}
+
+.pricing-card {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+.pricing-card img {
+  width: 150px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.pricing-card h2 {
+  font-size: 21px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.pricing-card p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .pricing-cards {
+    flex-direction: column;
+  }
+}
+
